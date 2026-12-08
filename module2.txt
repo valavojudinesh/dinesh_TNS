@@ -1,0 +1,65 @@
+
+# String Methods Demonstration
+
+text = "  Hello Python World  "
+
+print("Original String:", text)
+
+# Case conversion methods
+print("upper():", text.upper())
+print("lower():", text.lower())
+print("title():", text.title())
+print("capitalize():", text.capitalize())
+print("swapcase():", text.swapcase())
+
+# Remove spaces
+print("strip():", text.strip())
+print("lstrip():", text.lstrip())
+print("rstrip():", text.rstrip())
+
+# Search methods
+print("find('Python'):", text.find("Python"))
+print("rfind('o'):", text.rfind("o"))
+print("index('Python'):", text.index("Python"))
+print("count('o'):", text.count("o"))
+
+# Check methods
+print("startswith('Hello'):", text.strip().startswith("Hello"))
+print("endswith('World'):", text.strip().endswith("World"))
+print("isalpha():", "Python".isalpha())
+print("isdigit():", "12345".isdigit())
+print("isalnum():", "Python123".isalnum())
+print("islower():", "python".islower())
+print("isupper():", "PYTHON".isupper())
+print("isspace():", "   ".isspace())
+print("istitle():", "Hello World".istitle())
+
+# Replace method
+print("replace():", text.replace("Python", "Java"))
+
+# Split and Join
+words = text.strip().split()
+print("split():", words)
+
+joined = "-".join(words)
+print("join():", joined)
+
+# Center, Left and Right Justify
+print("center(30):", text.strip().center(30, "*"))
+print("ljust(30):", text.strip().ljust(30, "*"))
+print("rjust(30):", text.strip().rjust(30, "*"))
+
+# Partition
+print("partition('Python'):", text.partition("Python"))
+
+# Zfill
+num = "45"
+print("zfill(5):", num.zfill(5))
+
+# Encode
+print("encode():", text.encode())
+
+# String formatting
+name = "Rakesh"
+age = 20
+print("format(): My name is {} and I am {} years old.".format(name, age))
